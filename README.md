@@ -5,12 +5,13 @@ I'm interested in Python, machine learning, automation and developer tools.
 
 ## Open source contributions
 
-**4 merged PRs across projects with 140k+ combined stars.**
+**6 merged PRs across 5 projects with 204k+ combined stars.**
 
 | Project | Stars | Contribution |
 | :--- | ---: | :--- |
 | [Svelte](https://github.com/sveltejs/svelte) | 90.6k | Fixed case-insensitive CSS media query handling. [#20176](https://github.com/sveltejs/svelte/pull/20176) |
-| [Symfony](https://github.com/symfony/symfony) | 31.5k | Corrected English pluralization of genus and its compounds. [#70972](https://github.com/symfony/symfony/pull/70972) |
+| [Ultralytics](https://github.com/ultralytics/ultralytics) | 64.6k | Fixed non-finite depth measurements corrupting depth-map colorization. [#28108](https://github.com/ultralytics/ultralytics/pull/28108) |
+| [Symfony](https://github.com/symfony/symfony) | 31.5k | Corrected English pluralization of genus and its compounds; fixed case-insensitive list trimming and Unicode normalization. [#70972](https://github.com/symfony/symfony/pull/70972) · [#71067](https://github.com/symfony/symfony/pull/71067) |
 | [Compromise](https://github.com/spencermountain/compromise) | 12.2k | Fixed numeric comparisons treating invalid fractions as zero. [#1479](https://github.com/spencermountain/compromise/pull/1479) |
 | [docx](https://github.com/dolanmiu/docx) | 6k | Preserved print-only HTML content in exported Word documents. [#4153](https://github.com/dolanmiu/docx/pull/4153) |
 
