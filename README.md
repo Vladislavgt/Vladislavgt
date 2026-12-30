@@ -1,16 +1,20 @@
-## Hi there 👋
+<h1 align="center">Vladislav Okhota</h1>
+<p align="center">Applied Mathematics Student · Open Source Contributor</p>
 
-<!--
-**Vladislavgt/Vladislavgt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in Python, machine learning, automation and developer tools.
 
-Here are some ideas to get you started:
+## Open source contributions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**3 merged PRs across projects with 128k+ combined stars.**
+
+| Project | Stars | Contribution |
+| :--- | ---: | :--- |
+| [Svelte](https://github.com/sveltejs/svelte) | 90.6k | Fixed case-insensitive CSS media query handling. [#20176](https://github.com/sveltejs/svelte/pull/20176) |
+| [Symfony](https://github.com/symfony/symfony) | 31.5k | Corrected English pluralization of genus and its compounds. [#70972](https://github.com/symfony/symfony/pull/70972) |
+| [docx](https://github.com/dolanmiu/docx) | 6k | Preserved print-only HTML content in exported Word documents. [#4153](https://github.com/dolanmiu/docx/pull/4153) |
+
+[All my merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AVladislavgt+is%3Amerged)
+
+## Currently exploring
+
+Machine learning · Information retrieval · Computer vision · Developer tooling
