@@ -1,11 +1,11 @@
 <picture>
-  <source media="(max-width: 700px)" srcset="./assets/cover-mobile.svg">
-  <img src="./assets/cover.svg" width="100%" alt="Vladislav Okhota (@Vladislavgt), open-source contributor interested in machine learning, information retrieval, computer vision and web design. Interwoven silver and copper metallic threads form a sculptural mathematical knot.">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/cbd832323dd972daddfd7b85906cc2a173499aef/assets/cover-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/cbd832323dd972daddfd7b85906cc2a173499aef/assets/cover.svg" width="100%" alt="Vladislav Okhota (@Vladislavgt), open-source contributor interested in machine learning, information retrieval, computer vision and web design. Interwoven silver and copper metallic threads form a sculptural mathematical knot.">
 </picture>
 
 <picture>
-  <source media="(max-width: 700px)" srcset="./assets/patch-studies-mobile.svg">
-  <img src="./assets/patch-studies.svg" width="100%" alt="Contribution index: 13 merged patches across 12 upstream projects with 393k+ combined stars. Ten projects ranked by stars: Svelte, Ultralytics, ZXing, Glances, Symfony, Mongoose, urfave/cli, Buzz, PHPMailer and Autoprefixer. Their fixes and repository stars are shown. Every merged PR is linked in the complete patch index below.">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/cbd832323dd972daddfd7b85906cc2a173499aef/assets/patch-studies-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/cbd832323dd972daddfd7b85906cc2a173499aef/assets/patch-studies.svg" width="100%" alt="Contribution index: 13 merged patches across 12 upstream projects with 393k+ combined stars. Ten projects ranked by stars: Svelte, Ultralytics, ZXing, Glances, Symfony, Mongoose, urfave/cli, Buzz, PHPMailer and Autoprefixer. Their fixes and repository stars are shown. Every merged PR is linked in the complete patch index below.">
 </picture>
 
 Explore the complete patch index and links below.
