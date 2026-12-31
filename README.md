@@ -4,8 +4,13 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/cbd832323dd972daddfd7b85906cc2a173499aef/assets/patch-studies-mobile.svg">
-  <img src="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/cbd832323dd972daddfd7b85906cc2a173499aef/assets/patch-studies.svg" width="100%" alt="Contribution index: 13 merged patches across 12 upstream projects with 393k+ combined stars. Ten projects ranked by stars: Svelte, Ultralytics, ZXing, Glances, Symfony, Mongoose, urfave/cli, Buzz, PHPMailer and Autoprefixer. Their fixes and repository stars are shown. Every merged PR is linked in the complete patch index below.">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/13fb162a161fe2706cabf605e334a7d8bd17b0c1/assets/patch-studies-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/13fb162a161fe2706cabf605e334a7d8bd17b0c1/assets/patch-studies.svg" width="100%" alt="Contribution index: 13 merged patches across 12 upstream projects with 393k+ combined stars. Ten projects ranked by stars: Svelte, Ultralytics, ZXing, Glances, Symfony, Mongoose, urfave/cli, Buzz, PHPMailer and Autoprefixer. Their fixes and repository stars are shown. Every merged PR is linked in the complete patch index below.">
+</picture>
+
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/13fb162a161fe2706cabf605e334a7d8bd17b0c1/assets/contribution-atlas-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/13fb162a161fe2706cabf605e334a7d8bd17b0c1/assets/contribution-atlas.svg" width="100%" alt="Contribution atlas: 13 merged pull requests across 12 upstream projects, grouped by 6 production source languages. JavaScript (4): Svelte, Mongoose, Autoprefixer and Compromise. Python (3): Ultralytics, Glances and Buzz. PHP (3): Symfony (two patches) and PHPMailer. Java (1): ZXing. Go (1): urfave/cli. TypeScript (1): docx. Full PR links are available in the complete patch index below.">
 </picture>
 
 Explore the complete patch index and links below.
