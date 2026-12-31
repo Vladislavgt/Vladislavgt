@@ -5,7 +5,7 @@ I'm interested in Python, machine learning, automation and developer tools.
 
 ## Open source contributions
 
-**9 merged PRs across 8 projects with 300k+ combined stars.**
+**11 merged PRs across 10 projects with 346k+ combined stars.**
 
 | Project | Stars | Contribution |
 | :--- | ---: | :--- |
@@ -15,6 +15,8 @@ I'm interested in Python, machine learning, automation and developer tools.
 | [Glances](https://github.com/nicolargo/glances) | 34.2k | Fixed secondary process sorting by I/O and CPU time. [#4068](https://github.com/nicolargo/glances/pull/4068) |
 | [Symfony](https://github.com/symfony/symfony) | 31.5k | Corrected English pluralization of genus and its compounds; fixed case-insensitive list trimming and Unicode normalization. [#70972](https://github.com/symfony/symfony/pull/70972) · [#71067](https://github.com/symfony/symfony/pull/71067) |
 | [Mongoose](https://github.com/Automattic/mongoose) | 27.4k | Preserved explicitly null nested paths when applying model defaults. [#17013](https://github.com/Automattic/mongoose/pull/17013) |
+| [Buzz](https://github.com/chidiwilliams/buzz) | 23.8k | Preserved literal timing arrows in exported WebVTT subtitles. [#1816](https://github.com/chidiwilliams/buzz/pull/1816) |
+| [Autoprefixer](https://github.com/postcss/autoprefixer) | 22.2k | Preserved required transition prefixes alongside CSS custom properties. [#1624](https://github.com/postcss/autoprefixer/pull/1624) |
 | [Compromise](https://github.com/spencermountain/compromise) | 12.2k | Fixed numeric comparisons treating invalid fractions as zero. [#1479](https://github.com/spencermountain/compromise/pull/1479) |
 | [docx](https://github.com/dolanmiu/docx) | 6k | Preserved print-only HTML content in exported Word documents. [#4153](https://github.com/dolanmiu/docx/pull/4153) |
 
