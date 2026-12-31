@@ -5,12 +5,14 @@ I'm interested in Python, machine learning, automation and developer tools.
 
 ## Open source contributions
 
-**7 merged PRs across 6 projects with 232k+ combined stars.**
+**9 merged PRs across 8 projects with 300k+ combined stars.**
 
 | Project | Stars | Contribution |
 | :--- | ---: | :--- |
 | [Svelte](https://github.com/sveltejs/svelte) | 90.6k | Fixed case-insensitive CSS media query handling. [#20176](https://github.com/sveltejs/svelte/pull/20176) |
 | [Ultralytics](https://github.com/ultralytics/ultralytics) | 64.6k | Fixed non-finite depth measurements corrupting depth-map colorization. [#28108](https://github.com/ultralytics/ultralytics/pull/28108) |
+| [ZXing](https://github.com/zxing/zxing) | 34.4k | Fixed local calendar-day calculations across daylight saving time transitions in VEVENT durations. [#2247](https://github.com/zxing/zxing/pull/2247) |
+| [Glances](https://github.com/nicolargo/glances) | 34.2k | Fixed secondary process sorting by I/O and CPU time. [#4068](https://github.com/nicolargo/glances/pull/4068) |
 | [Symfony](https://github.com/symfony/symfony) | 31.5k | Corrected English pluralization of genus and its compounds; fixed case-insensitive list trimming and Unicode normalization. [#70972](https://github.com/symfony/symfony/pull/70972) · [#71067](https://github.com/symfony/symfony/pull/71067) |
 | [Mongoose](https://github.com/Automattic/mongoose) | 27.4k | Preserved explicitly null nested paths when applying model defaults. [#17013](https://github.com/Automattic/mongoose/pull/17013) |
 | [Compromise](https://github.com/spencermountain/compromise) | 12.2k | Fixed numeric comparisons treating invalid fractions as zero. [#1479](https://github.com/spencermountain/compromise/pull/1479) |
