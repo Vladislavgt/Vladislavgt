@@ -1,14 +1,14 @@
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/cover-mobile.svg">
-  <img src="./assets/cover.svg" width="100%" alt="Vladislav Okhota (@Vladislavgt), open-source contributor interested in machine learning, information retrieval, computer vision and web design. A folded surface is drawn in fine ivory lines.">
+  <img src="./assets/cover.svg" width="100%" alt="Vladislav Okhota (@Vladislavgt), open-source contributor interested in machine learning, information retrieval, computer vision and web design. Interwoven silver and copper metallic threads form a sculptural mathematical knot.">
 </picture>
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/patch-studies-mobile.svg">
-  <img src="./assets/patch-studies.svg" width="100%" alt="Patch studies: 13 merged fixes in 12 upstream projects. Ultralytics keeps invalid depth readings out of its colour scale. Buzz preserves literal arrows in WebVTT subtitle text.">
+  <img src="./assets/patch-studies.svg" width="100%" alt="Contribution index: 13 merged patches across 12 upstream projects with 393k+ combined stars. Ten projects ranked by stars: Svelte, Ultralytics, ZXing, Glances, Symfony, Mongoose, urfave/cli, Buzz, PHPMailer and Autoprefixer. Their fixes and repository stars are shown. Every merged PR is linked in the complete patch index below.">
 </picture>
 
-Read the patches: [Ultralytics #28108](https://github.com/ultralytics/ultralytics/pull/28108) · [Buzz #1816](https://github.com/chidiwilliams/buzz/pull/1816)
+Explore the complete patch index and links below.
 
 <details>
 <summary><b>The full patch index</b> · 13 merged pull requests</summary>
