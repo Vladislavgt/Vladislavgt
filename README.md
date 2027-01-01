@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/cbd832323dd972daddfd7b85906cc2a173499aef/assets/cover-mobile.svg">
-  <img src="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/cbd832323dd972daddfd7b85906cc2a173499aef/assets/cover.svg" width="100%" alt="Vladislav Okhota (@Vladislavgt), open-source contributor interested in machine learning, information retrieval, computer vision and web design. Interwoven silver and copper metallic threads form a sculptural mathematical knot.">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/d005d202e19f9d101c85d1fc21d3e990a14e225b/assets/cover-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Vladislavgt/Vladislavgt/d005d202e19f9d101c85d1fc21d3e990a14e225b/assets/cover.svg" width="100%" alt="Vlad Hunt (@Vladislavgt), open-source contributor interested in machine learning, information retrieval, computer vision and web design. Interwoven silver and copper metallic threads form a sculptural mathematical knot.">
 </picture>
 
 <picture>
