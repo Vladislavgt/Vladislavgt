@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 434 184" width="100%" role="img">
+<title>Sean Owen (ZXing · PR #2247): “Looks great—clean, minimal fix that adheres to RFC 5545 while preserving Java 8 and older Android compatibility.”</title>
+<style>
+  .glint, .trace { opacity: 0; }
+  @media (prefers-reduced-motion: reduce) {
+    .glint, .trace { display: none; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes silkBreath {
+      0%, 100% { opacity: 0.42; }
+      35% { opacity: 0.95; }
+      70% { opacity: 0.52; }
+    }
+    @keyframes cardGlint {
+      0%, 8% { transform: translateX(-160px) skewX(-22deg); opacity: 0; }
+      18% { opacity: 0.34; }
+      38% { transform: translateX(520px) skewX(-22deg); opacity: 0; }
+      100% { transform: translateX(520px) skewX(-22deg); opacity: 0; }
+    }
+    @keyframes curveTrace {
+      0%, 10% { stroke-dashoffset: 118; opacity: 0; }
+      16% { opacity: 0.95; }
+      42% { stroke-dashoffset: -28; opacity: 0.9; }
+      48%, 100% { stroke-dashoffset: -28; opacity: 0; }
+    }
+    @keyframes barPulse {
+      0%, 10%, 48%, 100% { opacity: 0.72; }
+      24% { opacity: 1; }
+    }
+    .silk { animation: silkBreath 9.6s ease-in-out 2.1s infinite; }
+    .glint { animation: cardGlint 9.6s ease-in-out 2.1s infinite; }
+    .trace { stroke-dasharray: 26 130; stroke-dashoffset: 118; animation: curveTrace 9.6s cubic-bezier(.35,0,.25,1) 2.1s infinite; }
+    .bar { animation: barPulse 9.6s ease-in-out 2.1s infinite; }
+  }
+</style>
+<defs>
+  <clipPath id="qc"><rect width="434" height="184" rx="12"/></clipPath>
+  <radialGradient id="qg" cx="86%" cy="84%" r="66%">
+    <stop offset="0%" stop-color="#d9954c" stop-opacity="0.52"/>
+    <stop offset="48%" stop-color="#6e3c1b" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#141514" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ribbon" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0%" stop-color="#d9954c" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#f2d189" stop-opacity="0.62"/>
+    <stop offset="100%" stop-color="#fff4d6" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="glintSweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#f2d189" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#fff5dc" stop-opacity="0.72"/>
+    <stop offset="100%" stop-color="#f2d189" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="qedge" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+  </linearGradient>
+</defs>
+<g clip-path="url(#qc)">
+  <rect width="434" height="184" fill="#141514"/>
+  <rect width="434" height="184" fill="url(#qg)" class="silk"/>
+  <!-- Copper silk caustic curves + travelling light spark -->
+  <path d="M 160 198 C 250 164, 330 148, 446 58" fill="none" stroke="url(#ribbon)" stroke-width="2.0" class="silk"/>
+  <path d="M 160 198 C 250 164, 330 148, 446 58" pathLength="100" fill="none" stroke="#fff3d1" stroke-width="2.6" stroke-linecap="round" class="trace"/>
+  <path d="M 195 202 C 280 174, 354 156, 450 86" fill="none" stroke="url(#ribbon)" stroke-width="1.0" opacity="0.55" class="silk"/>
+  <!-- Diagonal glass-glint sweep across the card -->
+  <rect x="0" y="0" width="110" height="184" fill="url(#glintSweep)" class="glint"/>
+  <rect width="434" height="184" rx="12" fill="none" stroke="url(#qedge)" stroke-width="1"/>
+  <!-- Left copper editorial accent bar -->
+  <rect x="0" y="24" width="3.2" height="68" rx="1.6" fill="#d9954c" class="bar"/>
+  <text x="24" y="44" fill="#f2efdf" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15.5" font-weight="600" letter-spacing="-0.1">“Looks great—clean, minimal fix that adheres to</text><text x="24" y="68" fill="#f2efdf" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15.5" font-weight="600" letter-spacing="-0.1">RFC 5545 while preserving Java 8 and older</text><text x="24" y="92" fill="#f2efdf" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15.5" font-weight="600" letter-spacing="-0.1">Android compatibility.”</text>
+  <!-- Author badge bottom-left -->
+  <rect x="24" y="126" width="36" height="36" rx="8" fill="#1e1c19" stroke="#3c342a" stroke-width="1"/>
+  <text x="42" y="149" text-anchor="middle" fill="#f2d189" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">ZX</text>
+  <text x="72" y="141" fill="#f2efdf" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" font-weight="700">Sean Owen</text>
+  <text x="72" y="158" fill="#a8a393" font-family="ui-monospace,Consolas,monospace" font-size="11">ZXing · PR #2247</text>
+</g>
+</svg>

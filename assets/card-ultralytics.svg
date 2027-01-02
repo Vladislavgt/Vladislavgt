@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 288" width="100%" role="img">
+<title>Ultralytics — Invalid depths stop distorting colour scales</title>
+<style>
+  .dim, .bad, .slW, .sp { opacity: 0; }
+  @media (prefers-reduced-motion: reduce) {
+    .dim, .bad, .slW, .sp { display: none; }
+    .ok { opacity: 1; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes dim {
+      0%, 76.67% { opacity: 0; }
+      78.75%, 90.00% { opacity: 0.48; }
+      94.58%, 100% { opacity: 0; }
+    }
+    @keyframes ok {
+      0%, 76.67% { opacity: 1; }
+      77.50%, 90.67% { opacity: 0; }
+      92.92%, 100% { opacity: 1; }
+    }
+    @keyframes bad {
+      0%, 76.67% { opacity: 0; }
+      77.50%, 90.42% { opacity: 1; }
+      91.25%, 100% { opacity: 0; }
+    }
+    @keyframes slW {
+      0%, 90.00% { opacity: 0; transform: scaleX(0); }
+      91.00% { opacity: 1; transform: scaleX(1); }
+      92.83%, 100% { opacity: 0; transform: scale(1, 0.12); }
+    }
+    .dim { animation: dim 12.0s ease-in-out infinite; }
+    .ok { animation: ok 12.0s ease-in-out infinite; }
+    .bad { animation: bad 12.0s ease-in-out infinite; }
+    .slW { transform-box: fill-box; transform-origin: left center; animation: slW 12.0s cubic-bezier(.2,.8,.2,1) infinite; }
+    @keyframes sp0 { 0%, 90.33% { opacity: 0; transform: translate(0px, 0px); }91.34% { opacity: 1.0; transform: translate(0.1px, -0.1px); }92.36% { opacity: 1.0; transform: translate(0.3px, 5.4px); }93.37% { opacity: 1.0; transform: translate(0.4px, 16.4px); }94.38% { opacity: 0.5; transform: translate(0.5px, 33.1px); }95.39% { opacity: 0.0; transform: translate(0.7px, 55.3px); }100% { opacity: 0; transform: translate(0px, 0px); } } .sp0 { animation: sp0 12.0s linear infinite; }
+    @keyframes sp1 { 0%, 90.46% { opacity: 0; transform: translate(0px, 0px); }91.38% { opacity: 1.0; transform: translate(3.2px, -3.8px); }92.30% { opacity: 1.0; transform: translate(6.3px, -3.0px); }93.23% { opacity: 1.0; transform: translate(9.5px, 2.5px); }94.15% { opacity: 0.5; transform: translate(12.7px, 12.6px); }95.07% { opacity: 0.0; transform: translate(15.8px, 27.5px); }100% { opacity: 0; transform: translate(0px, 0px); } } .sp1 { animation: sp1 12.0s linear infinite; }
+    @keyframes sp2 { 0%, 90.58% { opacity: 0; transform: translate(0px, 0px); }91.67% { opacity: 1.0; transform: translate(-2.9px, -2.0px); }92.75% { opacity: 1.0; transform: translate(-5.8px, 2.5px); }93.83% { opacity: 1.0; transform: translate(-8.8px, 13.4px); }94.92% { opacity: 0.5; transform: translate(-11.7px, 30.7px); }96.00% { opacity: 0.0; transform: translate(-14.6px, 54.4px); }100% { opacity: 0; transform: translate(0px, 0px); } } .sp2 { animation: sp2 12.0s linear infinite; }
+    @keyframes sp3 { 0%, 90.71% { opacity: 0; transform: translate(0px, 0px); }91.94% { opacity: 1.0; transform: translate(5.4px, -4.5px); }93.17% { opacity: 1.0; transform: translate(10.7px, -0.7px); }94.40% { opacity: 1.0; transform: translate(16.1px, 11.4px); }95.63% { opacity: 0.5; transform: translate(21.4px, 31.7px); }96.86% { opacity: 0.0; transform: translate(26.8px, 60.3px); }100% { opacity: 0; transform: translate(0px, 0px); } } .sp3 { animation: sp3 12.0s linear infinite; }
+    @keyframes sp4 { 0%, 90.83% { opacity: 0; transform: translate(0px, 0px); }91.87% { opacity: 1.0; transform: translate(-1.7px, -2.3px); }92.91% { opacity: 1.0; transform: translate(-3.4px, 1.2px); }93.95% { opacity: 1.0; transform: translate(-5.1px, 10.7px); }94.98% { opacity: 0.5; transform: translate(-6.8px, 26.0px); }96.02% { opacity: 0.0; transform: translate(-8.5px, 47.3px); }100% { opacity: 0; transform: translate(0px, 0px); } } .sp4 { animation: sp4 12.0s linear infinite; }
+    @keyframes sp5 { 0%, 90.96% { opacity: 0; transform: translate(0px, 0px); }92.31% { opacity: 1.0; transform: translate(2.8px, -1.5px); }93.66% { opacity: 1.0; transform: translate(5.7px, 6.9px); }95.02% { opacity: 1.0; transform: translate(8.5px, 25.4px); }96.37% { opacity: 0.5; transform: translate(11.3px, 53.9px); }97.72% { opacity: 0.0; transform: translate(14.2px, 92.4px); }100% { opacity: 0; transform: translate(0px, 0px); } } .sp5 { animation: sp5 12.0s linear infinite; }
+    @keyframes sp6 { 0%, 91.08% { opacity: 0; transform: translate(0px, 0px); }92.34% { opacity: 1.0; transform: translate(3.4px, -5.1px); }93.59% { opacity: 1.0; transform: translate(6.8px, -1.5px); }94.84% { opacity: 1.0; transform: translate(10.2px, 10.6px); }96.09% { opacity: 0.5; transform: translate(13.7px, 31.3px); }97.35% { opacity: 0.0; transform: translate(17.1px, 60.6px); }100% { opacity: 0; transform: translate(0px, 0px); } } .sp6 { animation: sp6 12.0s linear infinite; }
+    @keyframes sp7 { 0%, 91.21% { opacity: 0; transform: translate(0px, 0px); }92.52% { opacity: 1.0; transform: translate(5.6px, -2.9px); }93.84% { opacity: 1.0; transform: translate(11.3px, 3.7px); }95.15% { opacity: 1.0; transform: translate(16.9px, 19.7px); }96.47% { opacity: 0.5; transform: translate(22.5px, 45.2px); }97.78% { opacity: 0.0; transform: translate(28.2px, 80.2px); }100% { opacity: 0; transform: translate(0px, 0px); } } .sp7 { animation: sp7 12.0s linear infinite; }
+  }</style>
+<defs>
+  <linearGradient id="slashC" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#ff6a33" stop-opacity="0"/>
+    <stop offset="35%" stop-color="#ff8c42" stop-opacity="0.9"/>
+    <stop offset="72%" stop-color="#fff0cc"/>
+    <stop offset="100%" stop-color="#ff6a33" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="cg" cx="50%" cy="38%" r="62%">
+    <stop offset="0%" stop-color="#194d44" stop-opacity="0.65"/>
+    <stop offset="100%" stop-color="#141514" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ce" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+  </linearGradient>
+</defs>
+<rect width="278" height="288" rx="12" fill="#141514" stroke="url(#ce)" stroke-width="1"/>
+<rect width="278" height="288" rx="12" fill="url(#cg)"/>
+<text x="20" y="34" fill="#f2efdf" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="18" font-weight="700">Ultralytics</text>
+<text x="20" y="52" fill="#9a9588" font-family="ui-monospace,Consolas,monospace" font-size="11">COMPUTER VISION · PR #28108</text>
+<rect x="18" y="70" width="242" height="122" rx="8" fill="#0d0e0d" stroke="#2c2e2b"/>
+<rect x="18" y="70" width="242" height="122" rx="8" fill="#2b090d" class="dim"/>
+
+    <g class="ok">
+      <rect x="26" y="142" width="13" height="36" rx="2" fill="#cc8742" opacity="0.92"/><rect x="45" y="130" width="13" height="48" rx="2" fill="#d9954c" opacity="0.92"/><rect x="64" y="122" width="13" height="56" rx="2" fill="#e4a85a" opacity="0.92"/><rect x="83" y="112" width="13" height="66" rx="2" fill="#e8be6b" opacity="0.92"/><rect x="102" y="104" width="13" height="74" rx="2" fill="#a3d678" opacity="0.92"/><rect x="121" y="116" width="13" height="62" rx="2" fill="#58d68d" opacity="0.92"/><rect x="140" y="124" width="13" height="54" rx="2" fill="#48c996" opacity="0.92"/><rect x="159" y="132" width="13" height="46" rx="2" fill="#46b8a2" opacity="0.92"/><rect x="178" y="120" width="13" height="58" rx="2" fill="#58d68d" opacity="0.92"/><rect x="197" y="110" width="13" height="68" rx="2" fill="#8ed47c" opacity="0.92"/><rect x="216" y="126" width="13" height="52" rx="2" fill="#d9a455" opacity="0.92"/><rect x="235" y="136" width="13" height="42" rx="2" fill="#cc8742" opacity="0.92"/>
+      <rect x="182" y="80" width="66" height="20" rx="10" fill="#11291c" stroke="#4ade80" stroke-width="0.9"/>
+      <text x="215" y="94" text-anchor="middle" fill="#86efac" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">✓ NORM</text>
+    </g>
+    <g class="bad">
+      <rect x="26" y="169" width="13" height="9" rx="2" fill="#4f4844"/><rect x="45" y="166" width="13" height="12" rx="2" fill="#4f4844"/><rect x="64" y="164" width="13" height="14" rx="2" fill="#4f4844"/><rect x="83" y="161" width="13" height="17" rx="2" fill="#4f4844"/><rect x="102" y="159" width="13" height="19" rx="2" fill="#4f4844"/><rect x="121" y="86" width="13" height="92" rx="2" fill="#ff3b47"/><rect x="140" y="164" width="13" height="14" rx="2" fill="#4f4844"/><rect x="159" y="167" width="13" height="11" rx="2" fill="#4f4844"/><rect x="178" y="163" width="13" height="15" rx="2" fill="#4f4844"/><rect x="197" y="161" width="13" height="17" rx="2" fill="#4f4844"/><rect x="216" y="165" width="13" height="13" rx="2" fill="#4f4844"/><rect x="235" y="168" width="13" height="10" rx="2" fill="#4f4844"/>
+      <rect x="166" y="80" width="82" height="20" rx="10" fill="#2d1014" stroke="#ff424e" stroke-width="0.9"/>
+      <text x="207" y="94" text-anchor="middle" fill="#ff8f96" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">DEPTH: ∞</text>
+    </g>
+<g transform="translate(139.0 132.0) rotate(-26)"><path d="M-110 0 Q0 -8 110 0 Q0 8 -110 0 Z" fill="url(#slashC)" class="slW"/><path d="M-102 0 Q0 -3.2 102 0 Q0 3.2 -102 0 Z" fill="#ffffff" class="slW"/></g><rect x="91.7" y="155.1" width="4.5" height="4.5" rx="1" fill="#fff0c8" class="sp sp0"/><rect x="101.2" y="150.4" width="4.9" height="4.9" rx="1" fill="#ff9e52" class="sp sp1"/><rect x="135.5" y="133.7" width="4.3" height="4.3" rx="1" fill="#ff5252" class="sp sp2"/><rect x="150.0" y="126.7" width="4.7" height="4.7" rx="1" fill="#f2c078" class="sp sp3"/><rect x="120.2" y="141.2" width="4.4" height="4.4" rx="1" fill="#fff0c8" class="sp sp4"/><rect x="197.4" y="103.5" width="4.4" height="4.4" rx="1" fill="#ff9e52" class="sp sp5"/><rect x="193.4" y="105.5" width="3.4" height="3.4" rx="1" fill="#ff5252" class="sp sp6"/><rect x="203.4" y="100.6" width="4.7" height="4.7" rx="1" fill="#f2c078" class="sp sp7"/>
+<text x="20" y="222" fill="#e6e2d3" font-family="system-ui,-apple-system,sans-serif" font-size="13">Invalid depths stop distorting</text>
+<text x="20" y="240" fill="#e6e2d3" font-family="system-ui,-apple-system,sans-serif" font-size="13">colour scales</text>
+<text x="20" y="268" fill="#8f8a7d" font-family="ui-monospace,Consolas,monospace" font-size="11">64.7k ★</text>
+<g transform="translate(194, 256)">
+  <path transform="scale(0.88)" fill="#c084fc" d="M5 3.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm0 2.122a2.25 2.25 0 1 0-1.5 0v.878A2.25 2.25 0 0 0 5.75 8.5h1.5v2.128a2.251 2.251 0 1 0 1.5 0V8.5h1.5a2.25 2.25 0 0 0 2.25-2.25v-.878a2.25 2.25 0 1 0-1.5 0v.878a.75.75 0 0 1-.75.75h-4.5A.75.75 0 0 1 5 6.25v-.878Zm3.75 7.378a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm3-8.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Z"/>
+  <text x="18" y="11" fill="#c084fc" font-family="ui-monospace,Consolas,monospace" font-size="11.5" font-weight="700">Merged</text>
+</g>
+</svg>
