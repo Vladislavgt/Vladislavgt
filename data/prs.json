@@ -6,8 +6,18 @@
     "title": "fix(project): reuse silent scenes across equivalent JSON durations",
     "url": "https://github.com/harry0703/MoneyPrinterTurbo/pull/2117",
     "closed_at": "2027-01-01T02:26:12Z",
-    "stars": 151816,
+    "stars": 151875,
     "language": "Python"
+  },
+  {
+    "repo": "heygen-com/hyperframes",
+    "name": "hyperframes",
+    "number": 11466,
+    "title": "fix(cli): preserve the end of grouped caption cues",
+    "url": "https://github.com/heygen-com/hyperframes/pull/11466",
+    "closed_at": "2027-01-02T15:39:24Z",
+    "stars": 118781,
+    "language": "TypeScript"
   },
   {
     "repo": "sveltejs/svelte",
@@ -16,7 +26,7 @@
     "title": "fix: recognize mixed-case media types in MediaQuery",
     "url": "https://github.com/sveltejs/svelte/pull/20176",
     "closed_at": "2026-12-30T10:59:07Z",
-    "stars": 90684,
+    "stars": 90687,
     "language": "JavaScript"
   },
   {
@@ -26,7 +36,7 @@
     "title": "Ignore non-finite depth measurements when colorizing depth maps",
     "url": "https://github.com/ultralytics/ultralytics/pull/28108",
     "closed_at": "2026-12-30T19:09:15Z",
-    "stars": 64684,
+    "stars": 64688,
     "language": "Python"
   },
   {
@@ -46,7 +56,7 @@
     "title": "Respect the tie-breaker when sorting processes by I/O or CPU time",
     "url": "https://github.com/nicolargo/glances/pull/4068",
     "closed_at": "2026-12-31T08:28:55Z",
-    "stars": 34190,
+    "stars": 34191,
     "language": "Python"
   },
   {
@@ -56,7 +66,7 @@
     "title": "[String] Fix trimPrefix() and trimSuffix() with lists when ignoring case",
     "url": "https://github.com/symfony/symfony/pull/71067",
     "closed_at": "2026-12-30T19:09:26Z",
-    "stars": 31511,
+    "stars": 31513,
     "language": "PHP"
   },
   {
@@ -66,7 +76,7 @@
     "title": "[String] Fix the plural of genus in EnglishInflector",
     "url": "https://github.com/symfony/symfony/pull/70972",
     "closed_at": "2026-12-29T14:47:11Z",
-    "stars": 31511,
+    "stars": 31513,
     "language": "PHP"
   },
   {
@@ -76,7 +86,7 @@
     "title": "fix(model): preserve explicitly null nested paths in applyDefaults()",
     "url": "https://github.com/Automattic/mongoose/pull/17013",
     "closed_at": "2026-12-30T19:40:00Z",
-    "stars": 27438,
+    "stars": 27437,
     "language": "JavaScript"
   },
   {
@@ -96,7 +106,7 @@
     "title": "Keep timing arrows in WebVTT captions",
     "url": "https://github.com/chidiwilliams/buzz/pull/1816",
     "closed_at": "2026-12-31T11:23:20Z",
-    "stars": 23775,
+    "stars": 23781,
     "language": "Python"
   },
   {
@@ -136,7 +146,7 @@
     "title": "fix: keep print-only content under not screen in docx/html",
     "url": "https://github.com/dolanmiu/docx/pull/4153",
     "closed_at": "2026-12-30T16:37:49Z",
-    "stars": 6045,
+    "stars": 6046,
     "language": "TypeScript"
   }
 ]

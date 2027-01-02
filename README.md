@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Vlad Hunt (@Vladislavgt) — 14 merged pull requests across 13 upstream projects (545k+ combined stars).">
+  <img src="assets/hero.svg" width="100%" alt="Vlad Hunt (@Vladislavgt) — 15 merged pull requests across 14 upstream projects (664k+ combined stars).">
 </picture>
 
 ### Selected fixes
@@ -11,7 +11,7 @@
 
 <picture>
   <source media="(max-width: 640px)" srcset="assets/board-mobile.svg">
-  <img src="assets/board.svg" width="100%" alt="Split-flap board of 14 merged pull requests across 13 upstream repositories.">
+  <img src="assets/board.svg" width="100%" alt="Split-flap board of 15 merged pull requests across 14 upstream repositories.">
 </picture>
 
 ### What maintainers wrote
@@ -21,11 +21,12 @@
 
 <!-- pr-table:start -->
 <details>
-<summary><b>The full patch index</b> · 14 merged pull requests</summary>
+<summary><b>The full patch index</b> · 15 merged pull requests</summary>
 
 | Project | What changed |
 | :--- | :--- |
 | MoneyPrinterTurbo | [Equivalent JSON durations reuse silent-scene caches.](https://github.com/harry0703/MoneyPrinterTurbo/pull/2117) |
+| hyperframes | [fix(cli): preserve the end of grouped caption cues](https://github.com/heygen-com/hyperframes/pull/11466) |
 | svelte | [Mixed-case media types such as `SCREEN` are recognised.](https://github.com/sveltejs/svelte/pull/20176) |
 | ultralytics | [An infinite depth reading no longer distorts the image's colour scale.](https://github.com/ultralytics/ultralytics/pull/28108) |
 | zxing | [A one-calendar-day event keeps its local end time across a clock change.](https://github.com/zxing/zxing/pull/2247) |
@@ -39,7 +40,7 @@
 | compromise | [Invalid fractions are no longer treated as zero in comparisons.](https://github.com/spencermountain/compromise/pull/1479) |
 | docx | [Word exports keep print-only HTML content under `not screen`.](https://github.com/dolanmiu/docx/pull/4153) |
 
-[See all 14 merged upstream pull requests on GitHub](https://github.com/pulls?q=is%3Apr+author%3AVladislavgt+-user%3AVladislavgt+is%3Amerged)
+[See all 15 merged upstream pull requests on GitHub](https://github.com/pulls?q=is%3Apr+author%3AVladislavgt+-user%3AVladislavgt+is%3Amerged)
 
 </details>
 <!-- pr-table:end -->
